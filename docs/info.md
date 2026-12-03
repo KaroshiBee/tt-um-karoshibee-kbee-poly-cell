@@ -10,6 +10,9 @@ Add the certification number on this line after OSHWA issues it. This page
 is what Tiny Tapeout publishes. Do not regenerate the GDS to draw the number
 in metal.
 
+The full kbee project (oracle, proofs, and the ASIC sources this cell was
+cut from) is [gitlab.com/karoshibee/kbee](https://gitlab.com/karoshibee/kbee).
+
 ## How it works
 
 One sky130 cell on the Tiny Tapeout 1×2 analog tile. Six analog pins:
@@ -35,8 +38,8 @@ bound plus half a step, so the nominal codes are exact multiples of I.
 - Inverted bounds (Lower − Upper above half a step) cross the wires:
   Ox = Y, Oy = X.
 
-Both outputs are restored: 0 or one step of current. `ua[6]`, `ua[7]`, and
-the digital outputs are tied to VGND. There is no VAPWR use.
+Both outputs are restored: 0 or one step of current. The digital outputs
+are tied to VGND. `ua[6]` and `ua[7]` are unused. There is no VAPWR use.
 
 The on-chip bias sets the step. It does not have to be 50 nA. Bring-up
 measures the step and scales every pin current to it.

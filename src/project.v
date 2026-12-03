@@ -1,12 +1,12 @@
-# SPDX-License-Identifier: CERN-OHL-W-2.0-or-later
-# Copyright (c) 2026 Karoshibee LTD
-#
-# Tiny Tapeout top-port stub for the balanced base-3 cell.
-# The analog circuit is the GDS. This file only ties the digital outputs
-# off and names the analog pins.
-#
-# ua[0] X, ua[1] Y, ua[2] Lower, ua[3] Upper, ua[4] Ox, ua[5] Oy.
-# ua[6], ua[7], and the digital outputs are tied to VGND in the GDS.
+// SPDX-License-Identifier: CERN-OHL-W-2.0-or-later
+// Copyright (c) 2026 Karoshibee LTD
+//
+// Tiny Tapeout top-port stub for the balanced base-3 cell.
+// The analog circuit is the GDS. This file only ties the digital outputs
+// off and names the analog pins.
+//
+// ua[0] X, ua[1] Y, ua[2] Lower, ua[3] Upper, ua[4] Ox, ua[5] Oy.
+// ua[6] and ua[7] are unused. Digital outputs are tied to VGND in the GDS.
 
 `default_nettype none
 
@@ -29,6 +29,7 @@ module tt_um_karoshibee_kbee_poly_cell (
   assign uio_out = 8'b0;
   assign uio_oe  = 8'b0;
 
+  // ua[6]/ua[7] stay undriven in the GDS (analog_pins: 6).
   wire _unused = &{ena, clk, rst_n, ui_in, uio_in, ua[7:0], VDPWR, VGND};
 
 endmodule
