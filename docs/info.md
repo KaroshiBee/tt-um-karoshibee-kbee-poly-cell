@@ -1,8 +1,9 @@
 # kbee polymorphic current-mode cell
 
-This text is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-The GDS, LEF, and the circuit they describe are hardware under
-[CERN-OHL-W-2.0](https://cern-ohl.web.cern.ch/).
+This text is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+or any later version of that licence. The GDS, LEF, and the circuit they
+describe are hardware under [CERN-OHL-W-2.0](https://cern-ohl.web.cern.ch/)
+or any later version of CERN-OHL-W.
 
 OSHWA certification: UID \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
